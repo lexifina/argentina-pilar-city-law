@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/pilar/acts",
+ "path": "argentina/buenos-aires/pilar/acts",
+ "acts": 113,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Pilar (SIBOM)",
+ "name": "Pilar",
+ "code": "AR-B-PILAR",
+ "language": "es",
+ "coverage": "113 acts, 183 dated versions from 2017-11-03 to 2022-12-01",
+ "history": "in-force",
+ "history_from": "2017-11-03",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Pilar (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
